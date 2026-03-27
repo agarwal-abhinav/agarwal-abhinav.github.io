@@ -1,0 +1,155 @@
+/* ── Base ── */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    color: #333;
+    background: #fdfdfd;
+    line-height: 1.7;
+}
+
+a { color: #1a5276; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ── Layout ── */
+.container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 60px 24px 40px;
+}
+
+/* ── Bio Section ── */
+.bio {
+    display: flex;
+    gap: 36px;
+    align-items: flex-start;
+    margin-bottom: 48px;
+}
+
+.bio-photo {
+    flex-shrink: 0;
+    width: 180px;
+    height: 180px;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #e8e8e8;
+}
+
+.bio-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bio-photo.no-photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bio-photo.no-photo::after {
+    content: "Add photo.jpg";
+    color: #999;
+    font-size: 0.85rem;
+}
+
+.bio-text h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+    color: #1a1a1a;
+}
+
+.affiliation {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 14px;
+}
+
+.bio-description {
+    font-size: 0.98rem;
+    margin-bottom: 16px;
+}
+
+/* ── Links Row ── */
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.links a {
+    font-size: 0.9rem;
+    color: #1a5276;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* ── Projects ── */
+.projects h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 6px;
+    margin-bottom: 24px;
+    color: #1a1a1a;
+}
+
+.project {
+    margin-bottom: 28px;
+}
+
+.project h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.project-meta {
+    font-size: 0.88rem;
+    color: #777;
+    margin-bottom: 6px;
+}
+
+.project p {
+    font-size: 0.95rem;
+}
+
+.project-links {
+    margin-top: 6px;
+    display: flex;
+    gap: 14px;
+}
+
+.project-links a {
+    font-size: 0.88rem;
+    color: #1a5276;
+    border: 1px solid #ccc;
+    padding: 2px 10px;
+    border-radius: 3px;
+}
+
+.project-links a:hover {
+    background: #f0f4f8;
+    text-decoration: none;
+}
+
+/* ── Footer ── */
+footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 0.82rem;
+    color: #aaa;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+    .bio {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .bio-photo { width: 150px; height: 150px; }
+    .links { justify-content: center; }
+}
